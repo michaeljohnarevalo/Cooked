@@ -7,7 +7,7 @@ return(
       <div className="flex items-center justify-center gap-1 mb-4">
         <Flame className="w-10 h-10 md:w-12 md:h-12 text-neutral-400" />
         <h1 className="text-4xl md:text-5xl font-bold text-white">
-          COOKED
+          COOKD
         </h1>
         <Flame className="w-10 h-10 md:w-12 md:h-12 text-neutral-400" />
       </div>
