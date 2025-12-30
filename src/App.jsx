@@ -21,8 +21,7 @@ const [lastRoastTime, setLastRoastTime] = useState('')
 const cooldown = 30_000;
 
 
-//const HF_token =import.meta.env.HF_TOKEN;
-//const HF_model = 'Qwen/Qwen2.5-72B-Instruct';
+
 const GROQ_api = import.meta.env.VITE_GROQ_API_KEY;
 const RAPID_api = import.meta.env.VITE_RAPIDAPI_KEY;
 
