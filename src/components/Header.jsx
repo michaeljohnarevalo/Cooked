@@ -426,7 +426,9 @@ ${tracks}
 
 const data = await response.json();
 const roast = data[0].generated_text;
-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
+
+
+
 
 const HF_TOKEN = 'hf_YOUR_TOKEN_HERE'; // Replace with your token
   const HF_MODEL = 'Qwen/Qwen2.5-72B-Instruct';
