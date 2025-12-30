@@ -95,35 +95,7 @@ const extractPlaylistInfo = async (link) =>{
     }
   }
 };
-{/*
-dating api dekken gthb = 9cf0d92120msh401a42247ff6df5p1a60a4jsn92b38d026c40
-  
-const extractPlaylistInfo = (link) =>{
-  const mockPlaylist ={
-    'default':{
-      name: 'My Playlist',
-      tracks:[
-          'Blinding Lights - The Weeknd',
-          'Save Your Tears - The Weeknd',
-          'Levitating - Dua Lipa',
-          'Good 4 U - Olivia Rodrigo',
-          'Shivers - Ed Sheeran',
-          'Heat Waves - Glass Animals',
-          'Stay - The Kid LAROI & Justin Bieber',
-          'Ghost - Justin Bieber',
-          'Easy On Me - Adele',
-          'Industry Baby - Lil Nas X'
-      ]
-    }
-  };
 
-
-  if(link.includes ('spotify.com') || link.includes('open.spotify')){
-    return mockPlaylist.default 
-  };
-return null;
-};
-*/}
 
 const generateRoast = async () =>{
  if(!spotifyLink.trim()){
